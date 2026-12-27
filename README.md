@@ -37,6 +37,18 @@ python3 blackice.py --demo --json
 python3 -m unittest -v
 ```
 
+## Version History
+
+| Version | Date | Highlights & Feature Additions |
+| :--- | :--- | :--- |
+| **`v2.4.0`** | `2026-03` | Refined C2 beacon jitter-coefficient scoring, expanded MITRE ATT&CK v15 alert mappings, and hardened zero-dependency PCAPv2 edge-case parsing. |
+| **`v2.1.0`** | `2025-05` | Added `--json` SIEM-ready alert stream export and automated DGA subdomain Shannon entropy threshold calibration. |
+| **`v1.8.0`** | `2024-04` | Added RFC 8701 GREASE-filtered JA3 MD5 TLS ClientHello fingerprinting and synthetic offline attack-capture lab (`--demo`). |
+| **`v1.4.0`** | `2023-02` | Implemented DNS tunneling payload-length anomaly detector and horizontal/vertical SYN port-sweep correlator. |
+| **`v1.0.0`** | `2022-01` | First stable release: pure-Python binary libpcap decoder (Ethernet/IPv4/TCP/UDP) with real-time Matrix ANSI terminal HUD. |
+| **`v0.5.0`** | `2021-03` | Added offline packet reassembly and flow-interval periodicity statistics for long-dwell beacon hunting. |
+| **`v0.1.0`** | `2020-07` | Initial raw PCAP header parser and basic passive IPv4/TCP flow summary CLI. |
+
 ## License
 
 MIT — for defensive monitoring, threat hunting, and authorized purple-team lab analysis.
